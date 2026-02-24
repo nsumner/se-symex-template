@@ -1,0 +1,20 @@
+[project]
+name = "ex4"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "angr>=9.2.191",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+explore    = "ex4.explore:main"
+password   = "ex4.password:main"
+regression = "ex4.regression:main"
+
+
